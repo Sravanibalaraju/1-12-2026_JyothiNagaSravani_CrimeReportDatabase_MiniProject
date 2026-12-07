@@ -2,7 +2,7 @@
 .env.*
 !.env.example
 **/.env
-**/.env.*
+!**/.env.production
 !**/.env.example
 **/venv/
 **/.venv/
